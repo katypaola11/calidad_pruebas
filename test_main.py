@@ -1,25 +1,24 @@
 # test_main.py
 import pytest
-from busqueda import busqueda_binaria_iteractiva, busqueda_binaria_recursiva
+from busqueda import busqueda_binaria_iteractiva
 from ordenamiento import ordenamiento_burbuja
 
 
 #3 pruebas de búsqueda binaria
 
-def test_busqueda_binaria_iteractiva_encuentra_elemento():
+def test_busqueda_binaria_encuentra_elemento():
     arr = [5, 10, 20, 80, 90]
     assert busqueda_binaria_iteractiva(arr, 10) == 1
 
-def test_busqueda_binaria_iteractiva_no_encuentra_elemento():
+def test_busqueda_binaria_no_encuentra_elemento():
     arr = [5, 10, 20, 80, 90]
     assert busqueda_binaria_iteractiva(arr, 999) == -1
 
-def test_busqueda_binaria_recursiva_encuentra_elemento():
+def test_busqueda_binaria_primer_elemento():
     arr = [5, 10, 20, 80, 90]
-    assert busqueda_binaria_recursiva(arr, 20) == 2
+    assert busqueda_binaria_iteractiva(arr, 5) == 0
 
-
-#pruebas de ordenamiento burbuja
+# 3 pruebas de ordenamiento burbuja
 
 def test_burbuja_ordena_lista():
     arr = [64, 34, 25, 12, 22]
